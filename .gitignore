@@ -1,0 +1,14 @@
+# .NET / Visual Studio / VS Code build artifacts
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+TestResults/
+publish/
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
